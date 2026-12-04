@@ -1,5 +1,5 @@
 {% set name = "pysteps" %}
-{% set version = "1.21.5" %}
+{% set version = "2.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pysteps-{{ version }}.tar.gz
-  sha256: 94b845a31fa552c4aff21c8f7674c881e598de62ff5cf8ddc89f8d6d4de47759
+  sha256: 34f0b5106dc519c8f2443b12a23e7d32b0e1aa6b676f5c688cd44cc006cd70b7
 
 build:
   number: 0
